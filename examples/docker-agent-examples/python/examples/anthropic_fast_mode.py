@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/anthropic-fast-mode.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.168.1 examples/anthropic-fast-mode.yaml by `make generate_config_types`. Do not edit.
 #
 # Fast mode runs the same model at up to 2.5x output speed at premium pricing.
 # Claude API only; supported models and rate limits are listed in the docs.

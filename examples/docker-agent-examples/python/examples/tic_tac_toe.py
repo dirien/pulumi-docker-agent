@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/tic-tac-toe.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.168.1 examples/tic-tac-toe.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -60,7 +60,7 @@ Before the game, you must prepare an html page that visually represents the Tic-
         # BLUE Player
         {
             "name": "player_blue",
-            "model": "openai/gpt-4.1-nano",
+            "model": "openai/gpt-4.1-mini",
             "description": "A Tic-Tac-Toe player",
             "instruction": """\
 You know how to play Tic-Tac-Toe. You will be playing against another agent in a game organized by a third agent.

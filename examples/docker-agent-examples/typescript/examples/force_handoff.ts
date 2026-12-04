@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/force_handoff.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/force_handoff.yaml by `make generate_config_types`. Do not edit.
 //
 // Deterministic pipeline using force_handoff:
 //
@@ -17,7 +17,7 @@ export const config = new dockeragent.AgentConfig("force_handoff", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Extracts the key facts and entities from the user's input",
             instruction: `\
 You are the first stage of a two-stage pipeline.
@@ -29,7 +29,7 @@ next agent in the pipeline will do that.
         },
         {
             name: "summarizer",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Produces the final summary from the extracted facts",
             instruction: `\
 You are the final stage of a two-stage pipeline.

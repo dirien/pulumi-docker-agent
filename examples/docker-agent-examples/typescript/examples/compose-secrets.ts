@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/compose-secrets.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/compose-secrets.yaml by `make generate_config_types`. Do not edit.
 //
 // Example: Using Docker Compose secrets with docker-agent
 //
@@ -33,7 +33,7 @@ export const config = new dockeragent.AgentConfig("compose-secrets", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "A helpful assistant running with Docker Compose secrets",
             instruction: `\
 You are a helpful assistant. Your API key was securely provided

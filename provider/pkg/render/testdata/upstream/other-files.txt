@@ -1,5 +1,7 @@
-# The example files of github.com/docker/docker-agent v1.166.0 that are not copied here.
+# The example files of github.com/docker/docker-agent v1.168.1 that are not copied here.
 README.md
+ag-ui/README.md
+ag-ui/index.html
 chat/main.go
 chatgpt-images.png
 dhi/.env

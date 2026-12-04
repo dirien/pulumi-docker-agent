@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/fetch_headers.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/fetch_headers.yaml by `make generate_config_types`. Do not edit.
 //
 // Demonstrates the `headers` field on the fetch toolset. Headers are
 // attached to every request, with `${env.VAR}` expansion so secrets stay
@@ -13,7 +13,7 @@ export const config = new dockeragent.AgentConfig("fetch_headers", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description:
                 "Fetches pages from an internal documentation portal that requires a bearer token.",
             instruction: `\

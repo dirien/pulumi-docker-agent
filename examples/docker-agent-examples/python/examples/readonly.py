@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/readonly.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.168.1 examples/readonly.yaml by `make generate_config_types`. Do not edit.
 #
 # Demonstrates the `readonly` attribute on toolsets and agents.
 #
@@ -24,7 +24,7 @@ config = dockeragent.AgentConfig(
         # Agent-level readonly: every toolset is restricted to its read-only tools.
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "A read-only agent that can inspect but never modify the project.",
             "instruction": """\
 You can explore the filesystem and run read-only shell commands to
@@ -39,7 +39,7 @@ a change, explain what you would do and hand off to the `editor` agent.
         # shell toolset keeps all of its tools.
         {
             "name": "inspector",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "An agent whose filesystem access is read-only but can still run shell commands.",
             "instruction": """\
 Use the filesystem tools to read and search files (you cannot write
@@ -51,7 +51,7 @@ them), and the shell to run any command you need.
         # read-write; mark the agent itself readonly to constrain it everywhere.
         {
             "name": "editor",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "An agent that can modify files.",
             "instruction": """\
 You can read and write files. Make the requested changes carefully.

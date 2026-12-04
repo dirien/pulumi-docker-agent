@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/redact_secrets_hooks.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.168.1 examples/redact_secrets_hooks.yaml by `make generate_config_types`. Do not edit.
 #
 # Demonstrates wiring the redact_secrets builtin from YAML hooks
 # directly, instead of through the agent-level `redact_secrets` flag
@@ -7,6 +7,14 @@
 # Auto-injection deduplicates identical entries (including names and
 # per-hook options), so spelling these defaults out by hand is safe and is
 # useful when you want to:
+#
+# One exception: on tool_response_transform the runtime marks both
+# auto-injected redaction passes (when it brackets configured transforms) with
+# an internal identity that no YAML entry can reproduce, so the final scrub
+# can never be deduplicated away — not even by an explicit entry that copies
+# its `name` and options. The redact_secrets entry below therefore runs in
+# addition to those automatic passes (a no-op when nothing matches);
+# limit_large_tool_results keeps deduplicating normally.
 #
 #   * scope the rewrite to a subset of tools (set `matcher:` to a
 #     regex instead of `*`),

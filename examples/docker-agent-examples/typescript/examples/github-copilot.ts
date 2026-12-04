@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/github-copilot.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/github-copilot.yaml by `make generate_config_types`. Do not edit.
 //
 // GitHub Copilot requires a `Copilot-Integration-Id` header on every request
 // to https://api.githubcopilot.com. docker-agent sends `copilot-developer-cli`
@@ -19,7 +19,7 @@ export const config = new dockeragent.AgentConfig("github-copilot", {
     agents: [
         {
             name: "root",
-            model: "github-copilot/gpt-5.5",
+            model: "github-copilot/gpt-5.6-sol",
             description: "A helpful AI assistant powered by GitHub Copilot",
             instruction: `\
 You are a helpful AI assistant.
@@ -28,9 +28,9 @@ Be helpful, accurate, and concise in your responses.
         },
     ],
     models: {
-        "github-copilot/gpt-5.5": {
+        "github-copilot/gpt-5.6-sol": {
             provider: "github-copilot",
-            model: "gpt-5.5",
+            model: "gpt-5.6-sol",
             // Optional: override the default Copilot-Integration-Id header or add
             // any other custom HTTP headers. Header names are matched
             // case-insensitively against the default.

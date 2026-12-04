@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/coding_harness_background_agents.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/coding_harness_background_agents.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("coding_harness_background_age
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Orchestrator that runs external coding harnesses in parallel",
             instruction: `\
 You coordinate coding work across external coding harnesses.

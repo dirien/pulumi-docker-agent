@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/fetch_domain_filtering.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.168.1 examples/fetch_domain_filtering.yaml by `make generate_config_types`. Do not edit.
 //
 // Demonstrates domain filtering for the fetch tool. The agent is only allowed
 // to fetch URLs whose host matches one of the entries in `allowed_domains`
@@ -11,7 +11,7 @@ export const config = new dockeragent.AgentConfig("fetch_domain_filtering", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "An agent restricted to Docker and GitHub documentation.",
             instruction: `\
 You are a documentation assistant. You may only fetch pages from the
@@ -35,7 +35,7 @@ external resource, politely refuse and suggest a search instead.
         // `safe_fetch` with `-a safe_fetch` to try this variant.
         {
             name: "safe_fetch",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "An agent that can fetch the open web except a few sensitive hosts.",
             instruction: `\
 You are a research assistant. Use the fetch tool to gather information
