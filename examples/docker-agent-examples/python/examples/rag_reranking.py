@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/rag/reranking.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/rag/reranking.yaml by `make generate_config_types`. Do not edit.
 #
 # This example demonstrates a chunked embeddings rag with final reranking of results
 #
@@ -99,7 +99,7 @@ When scoring relevance, prioritize:
         },
         "openai-rerank": {
             "provider": "openai",
-            "model": "gpt-4.1-nano",
+            "model": "gpt-4.1-mini",
             "max_tokens": 64000,
         },
         "gemini-rerank": {

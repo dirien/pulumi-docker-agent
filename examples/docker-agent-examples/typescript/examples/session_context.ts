@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/session_context.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.170.1 examples/session_context.yaml by `make generate_config_types`. Do not edit.
 //
 // Reuse a previous session as context.
 //
@@ -17,7 +17,7 @@ export const config = new dockeragent.AgentConfig("session_context", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Assistant that can build on earlier sessions",
             instruction: `\
 You can reuse work from earlier sessions. When the user refers to a

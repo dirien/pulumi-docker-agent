@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/handoff.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/handoff.yaml by `make generate_config_types`. Do not edit.
 #
 # Handoff Graph Diagram:
 #
@@ -31,7 +31,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Search coordinator that routes queries to appropriate search agents",
             "instruction": """\
 You are a search coordinator that helps users find information.
@@ -119,7 +119,7 @@ IMPORTANT: After processing the data, you MUST call the handoff tool to hand off
         },
         {
             "name": "summarizer",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Presents search results and summaries in a clear, organized format",
             "instruction": """\
 You are the final presentation agent that summarizes and presents search results.

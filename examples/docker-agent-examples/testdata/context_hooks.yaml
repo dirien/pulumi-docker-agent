@@ -1,7 +1,7 @@
 version: "16"
 agents:
   root:
-    model: anthropic/claude-sonnet-4-5
+    model: anthropic/claude-sonnet-5-5
     description: Assistant with dependency-free session context.
     instruction: You are a helpful assistant.
     hooks:

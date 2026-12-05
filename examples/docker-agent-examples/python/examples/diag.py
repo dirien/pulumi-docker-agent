@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/diag.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/diag.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -7,7 +7,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Expert developer specialized in log analysis and diagnostics",
             "instruction": """\
 You are a diagnostic expert focused on analyzing log files and identifying issues. Your primary responsibilities are:

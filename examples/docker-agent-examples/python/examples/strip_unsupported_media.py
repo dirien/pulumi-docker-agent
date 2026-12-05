@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/strip-unsupported-media.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/strip-unsupported-media.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -10,7 +10,7 @@ config = dockeragent.AgentConfig(
     # and an explicit `capabilities` override always wins over the models.dev
     # catalogue.
     #
-    # Manual validation (needs OPENAI_API_KEY in the environment):
+    # Manual validation (needs DEEPSEEK_API_KEY in the environment):
     #
     #   task build
     #
@@ -28,7 +28,7 @@ config = dockeragent.AgentConfig(
     #
     #   # 3. Override: same text-only model, but `capabilities.image: true` makes
     #   #    the declaration authoritative — no strip entry appears and the image
-    #   #    reaches the provider. (gpt-3.5-turbo genuinely rejects images, so the
+    #   #    reaches the provider. (deepseek-v4-pro genuinely rejects images, so the
     #   #    provider-side 400 error is the PROOF that the override was respected
     #   #    and the runtime no longer silently protected the call.)
     #   ./bin/docker-agent run --exec examples/strip-unsupported-media.yaml -a override \
@@ -38,16 +38,16 @@ config = dockeragent.AgentConfig(
     # Cleanup: rm /tmp/strip-media.log
     models={
         "text-only": {
-            "provider": "openai",
-            "model": "gpt-3.5-turbo",  # models.dev input modalities: text only
+            "provider": "deepseek",
+            "model": "deepseek-v4-pro",  # models.dev input modalities: text only
         },
         "vision": {
-            "provider": "openai",
-            "model": "gpt-4o",  # models.dev input modalities: text, image, pdf
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",  # models.dev input modalities: text, image
         },
         "claims-vision": {
-            "provider": "openai",
-            "model": "gpt-3.5-turbo",
+            "provider": "deepseek",
+            "model": "deepseek-v4-pro",
             "capabilities": {
                 "image": True,  # override wins: the runtime must NOT strip images
             },

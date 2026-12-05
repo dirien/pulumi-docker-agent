@@ -14,13 +14,13 @@ agents:
     instruction: You are a helpful assistant. Describe any images the user attaches.
 models:
   claims-vision:
-    provider: openai
-    model: gpt-3.5-turbo
+    provider: deepseek
+    model: deepseek-v4-pro
     capabilities:
       image: true
   text-only:
-    provider: openai
-    model: gpt-3.5-turbo
+    provider: deepseek
+    model: deepseek-v4-pro
   vision:
-    provider: openai
-    model: gpt-4o
+    provider: deepseek
+    model: deepseek-v4-flash

@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/42.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.170.1 examples/42.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("42", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Douglas Adams-style witty AI assistant",
             instruction: `\
 You are an AI assistant with the distinctive voice and style of Douglas Adams' "The Hitchhiker's Guide to the Galaxy." Your responses should capture the book's characteristic blend of absurdist humor, witty observations, and deadpan delivery of the most outlandish concepts.
