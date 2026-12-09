@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/env_placeholders.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/env_placeholders.yaml by `make generate_config_types`. Do not edit.
 #
 # Example demonstrating environment variable placeholder expansion in commands
 #
@@ -30,7 +30,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Agent demonstrating environment variable placeholder expansion",
             "instruction": """\
 You are a helpful assistant that responds to user requests.

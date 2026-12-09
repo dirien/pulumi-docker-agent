@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/background_agents.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.170.1 examples/background_agents.yaml by `make generate_config_types`. Do not edit.
 //
 // This example demonstrates the background_agents toolset, which lets a
 // coordinator dispatch work to multiple sub-agents in parallel rather than
@@ -13,7 +13,7 @@ export const config = new dockeragent.AgentConfig("background_agents", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Research coordinator that dispatches work in parallel",
             instruction: `\
 You are a research coordinator. When the user asks a question:
@@ -44,7 +44,7 @@ up-to-date information. Provide concise summaries with sources.
         },
         {
             name: "code_analyst",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Analyses local code and provides technical insights",
             instruction: `\
 You are a code analyst. Read the codebase to answer technical

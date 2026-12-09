@@ -1,0 +1,15 @@
+version: "16"
+agents:
+  root:
+    model: uncensoredlabs_model
+    description: Assistant using UncensoredLabs
+    instruction: |
+      You are a helpful assistant.
+    toolsets:
+      - type: filesystem
+      - type: shell
+      - type: think
+models:
+  uncensoredlabs_model:
+    provider: uncensoredlabs
+    model: deepseek-v4.1-flash-fast

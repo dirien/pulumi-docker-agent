@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Upgrade docker-agent from v1.166.0 to v1.170.1 (configuration version `"16"`): 2 properties added, 4 descriptions changed; the new configuration keys are typed inputs of `AgentConfig`.
 - The `user-settings-yaml` example reads existing files with `getUserSettings` and `getAgentsIgnore`, and sets `keepAwake` and `backgroundCompaction`. The Go examples of `getUserSettings` and `getAgentsIgnore` call `LookupUserSettings` and `LookupAgentsIgnore`, the names the Go SDK gives functions that share their name with a resource.
 - Every complete agent configuration of the docs that ship with the pinned docker-agent (255 at v1.166.0) is now round-tripped through the typed inputs in the tests, and the docs examples with an older `version` are checked again instead of skipped.
 - Upgrade docker-agent from v1.150.0 to v1.166.0 (configuration version `"16"`). New typed inputs: `contextWindow` and `streamIdleTimeout` on models (`ModelDef`), `streamIdleTimeout` on `runtime`, and `standaloneSse` on remote MCP servers; `streamIdleTimeoutInt: -1` turns the stream idle timer off. The `command-code` harness type is accepted in configurations, and `AgentRun` rejects it during preview like `pi` and `opencode`.

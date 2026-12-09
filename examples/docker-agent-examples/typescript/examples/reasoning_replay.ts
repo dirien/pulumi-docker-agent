@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/reasoning_replay.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.170.1 examples/reasoning_replay.yaml by `make generate_config_types`. Do not edit.
 //
 // Example: Replaying reasoning to an OpenAI-compatible model
 //

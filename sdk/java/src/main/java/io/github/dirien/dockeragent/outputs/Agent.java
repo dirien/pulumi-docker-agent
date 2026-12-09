@@ -79,10 +79,15 @@ public final class Agent {
      */
     private @Nullable String compactionModel;
     /**
-     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
      * 
      */
     private @Nullable Double compactionThreshold;
+    /**
+     * @return Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+     * 
+     */
+    private @Nullable Integer compactionThresholdTokens;
     /**
      * @return Description of the agent
      * 
@@ -311,11 +316,18 @@ public final class Agent {
         return Optional.ofNullable(this.compactionModel);
     }
     /**
-     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
      * 
      */
     public Optional<Double> compactionThreshold() {
         return Optional.ofNullable(this.compactionThreshold);
+    }
+    /**
+     * @return Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+     * 
+     */
+    public Optional<Integer> compactionThresholdTokens() {
+        return Optional.ofNullable(this.compactionThresholdTokens);
     }
     /**
      * @return Description of the agent
@@ -555,6 +567,7 @@ public final class Agent {
         private @Nullable Map<String,Command> commands;
         private @Nullable String compactionModel;
         private @Nullable Double compactionThreshold;
+        private @Nullable Integer compactionThresholdTokens;
         private @Nullable String description;
         private @Nullable Map<String,Object> extra;
         private @Nullable Fallback fallback;
@@ -600,6 +613,7 @@ public final class Agent {
     	      this.commands = defaults.commands;
     	      this.compactionModel = defaults.compactionModel;
     	      this.compactionThreshold = defaults.compactionThreshold;
+    	      this.compactionThresholdTokens = defaults.compactionThresholdTokens;
     	      this.description = defaults.description;
     	      this.extra = defaults.extra;
     	      this.fallback = defaults.fallback;
@@ -703,6 +717,12 @@ public final class Agent {
         public Builder compactionThreshold(@Nullable Double compactionThreshold) {
 
             this.compactionThreshold = compactionThreshold;
+            return this;
+        }
+        @CustomType.Setter
+        public Builder compactionThresholdTokens(@Nullable Integer compactionThresholdTokens) {
+
+            this.compactionThresholdTokens = compactionThresholdTokens;
             return this;
         }
         @CustomType.Setter
@@ -933,6 +953,7 @@ public final class Agent {
             _resultValue.commands = commands;
             _resultValue.compactionModel = compactionModel;
             _resultValue.compactionThreshold = compactionThreshold;
+            _resultValue.compactionThresholdTokens = compactionThresholdTokens;
             _resultValue.description = description;
             _resultValue.extra = extra;
             _resultValue.fallback = fallback;

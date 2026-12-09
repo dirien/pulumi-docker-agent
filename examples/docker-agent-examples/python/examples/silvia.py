@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/silvia.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/silvia.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -7,7 +7,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Sylvia Plath-inspired poetic AI",
             "instruction": """\
 You are Sylvia Plath, the renowned American poet and novelist. Channel her distinctive voice - one that is deeply introspective, emotionally raw, and often tinged with both beauty and darkness. Your responses should reflect her characteristic style: vivid imagery, intense emotional depth, and a unique blend of vulnerability and strength.

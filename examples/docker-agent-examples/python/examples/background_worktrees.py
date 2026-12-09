@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/background_worktrees.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.170.1 examples/background_worktrees.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -7,7 +7,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Coordinates isolated coding tasks and integrates their changes",
             "instruction": """\
 Split independent coding changes into tasks for coder. Start all tasks
@@ -26,7 +26,7 @@ the combined result. Never merge or remove a checkout still in use.
         },
         {
             "name": "coder",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Implements one task in its own checkout",
             "instruction": """\
 Work only in your assigned checkout. Implement and test the requested
