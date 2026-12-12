@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/thinking_budget.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/thinking_budget.yaml by `make generate_config_types`. Do not edit.
 #
 # Run the demo command with:
 # docker agent run thinking_budget.yaml -c demo
@@ -12,7 +12,7 @@ config = dockeragent.AgentConfig(
             "name": "root",
             "model": "gpt-5-mini-min",  # <- try with gpt-5-mini-high, gpt-5-6-max, or gpt-5-6-none
             # model: claude-4-6-sonnet-min # <- try with claude-4-6-sonnet-high or claude-opus-4-8-adaptive
-            # model: gemini-2-5-flash-dynamic-thinking # <- try with -no-thinking, -low or -high variants
+            # model: gemini-4-neon-adaptive # <- try with -low or -xhigh variants
             "description": "a helpful assistant that thinks",
             "instruction": "you are a helpful assistant who can also use tools, but only if you need to",
             "simple_commands": {
@@ -73,25 +73,20 @@ config = dockeragent.AgentConfig(
                 "thinking_display": "summarized",  # <- "summarized" or "omitted" on 4.6+ models; "display" is pre-4.6 only (Opus 4.7 defaults to omitted)
             },
         },
-        "gemini-2-5-flash-dynamic-thinking": {
+        "gemini-4-neon-adaptive": {
             "provider": "google",
-            "model": "gemini-2.5-flash",
-            "thinking_budget_tokens": -1,  # <- google only, dynamic thinking
+            "model": "gemini-4-neon",
+            "thinking_budget": "adaptive",  # <- the model's default thinking level
         },
-        "gemini-2-5-flash-no-thinking": {
+        "gemini-4-neon-low": {
             "provider": "google",
-            "model": "gemini-2.5-flash",
-            "thinking_budget_tokens": 0,  # <- google only, no thinking
+            "model": "gemini-4-neon",
+            "thinking_budget": "low",  # <- gemini always thinks; "none"/0 also lowers to "low"
         },
-        "gemini-2-5-flash-low": {
+        "gemini-4-neon-xhigh": {
             "provider": "google",
-            "model": "gemini-2.5-flash",
-            "thinking_budget_tokens": 1024,
-        },
-        "gemini-2-5-flash-high": {
-            "provider": "google",
-            "model": "gemini-2.5-flash",
-            "thinking_budget_tokens": 24576,  # <- google's maximum thinking budget for all models except Gemini 2.5 Pro (max 32768)
+            "model": "gemini-4-neon",
+            "thinking_budget": "xhigh",  # <- gemini takes levels only; unsupported levels are clamped
         },
         "bedrock-opus-4-8-adaptive": {
             "provider": "amazon-bedrock",

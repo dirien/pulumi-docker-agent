@@ -90,12 +90,12 @@ models:
 
   openai-rerank:
     provider: openai
-    model: gpt-4.1-nano
+    model: gpt-4.1-mini
     max_tokens: 64000
 
   gemini-rerank:
     provider: google
-    model: gemini-2.5-flash
+    model: gemini-4-hydrogen
     max_tokens: 64000
   
   claude-rerank:

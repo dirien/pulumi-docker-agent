@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/api-tool.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/api-tool.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -9,7 +9,7 @@ config = dockeragent.AgentConfig(
             "name": "root",
             "description": "Chess.com daily puzzle agent",
             "instruction": "Call the daily-puzzle tool and print the puzzle in ascii with unicode chess pieces. Do not solve the puzzle for them, only provide hints and guidance.",
-            "model": "google/gemini-2.5-pro",
+            "model": "google/gemini-4-carbon",
             "welcome_message": """\
 ♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕
 

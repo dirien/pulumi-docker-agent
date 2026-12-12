@@ -53,7 +53,7 @@ models:
     max_tokens: 1000
   gemini:
     provider: google
-    model: gemini-2.5-flash
+    model: gemini-4-hydrogen
     max_tokens: 8000
   gpt_vision:
     provider: openai

@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/gemini_image_output.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/gemini_image_output.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -52,7 +52,7 @@ export const config = new dockeragent.AgentConfig("gemini_image_output", {
     //     "Generate an image of a lighthouse at sunset as assets/lighthouse.png"
     //   docker agent run examples/gemini_image_output.yaml \
     //     "Generate an image of a whale and save it as whale.jpg"
-    models: { "gemini-image": { provider: "google", model: "gemini-2.5-flash-image" } },
+    models: { "gemini-image": { provider: "google", model: "gemini-3.1-flash-image" } },
     agents: [
         {
             name: "root",

@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/model_picker.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/model_picker.yaml by `make generate_config_types`. Do not edit.
 #
 # This example demonstrates the model_picker toolset, which lets the agent
 # dynamically switch between models mid-conversation. The agent can pick the
@@ -12,7 +12,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "google/gemini-2.5-flash-lite",
+            "model": "google/gemini-3.5-flash-lite",
             "description": "A versatile assistant that picks the best model for each task",
             "instruction": """\
 You are a helpful assistant with access to multiple AI models.
@@ -27,7 +27,7 @@ You are a helpful assistant with access to multiple AI models.
 
 ## Model selection policy
 
-Your default model (`gemini-2.5-flash-lite`) is fast and cheap but
+Your default model (`gemini-3.5-flash-lite`) is fast and cheap but
 limited. You MUST follow this policy for every user message:
 
 1. **Classify first.** Decide whether the request is *trivial*
@@ -52,7 +52,7 @@ limited. You MUST follow this policy for every user message:
 on the default model. When in doubt, switch.
 """,
                     "models": [
-                        "google/gemini-2.5-flash-lite",
+                        "google/gemini-3.5-flash-lite",
                         "anthropic/claude-haiku-4-5",
                     ],
                 },

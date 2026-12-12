@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/first_available.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/first_available.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -21,7 +21,7 @@ You are a helpful assistant.
             firstAvailable: [
                 "anthropic/claude-sonnet-4-6",
                 "openai/gpt-5",
-                "google/gemini-2.5-flash",
+                "google/gemini-4-hydrogen",
                 "dmr/ai/qwen3",
             ],
         },

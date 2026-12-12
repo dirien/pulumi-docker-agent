@@ -14,7 +14,8 @@ import java.util.StringJoiner;
         Codex("codex"),
         Pi("pi"),
         OpenCode("opencode"),
-        CommandCode("command-code");
+        CommandCode("command-code"),
+        Antigravity("antigravity");
 
         private final String value;
 

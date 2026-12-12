@@ -37,22 +37,18 @@ models:
     thinking_budget: adaptive
     provider_opts:
       thinking_display: summarized
-  gemini-2-5-flash-dynamic-thinking:
+  gemini-4-neon-adaptive:
     provider: google
-    model: gemini-2.5-flash
-    thinking_budget: -1
-  gemini-2-5-flash-high:
+    model: gemini-4-neon
+    thinking_budget: adaptive
+  gemini-4-neon-low:
     provider: google
-    model: gemini-2.5-flash
-    thinking_budget: 24576
-  gemini-2-5-flash-low:
+    model: gemini-4-neon
+    thinking_budget: low
+  gemini-4-neon-xhigh:
     provider: google
-    model: gemini-2.5-flash
-    thinking_budget: 1024
-  gemini-2-5-flash-no-thinking:
-    provider: google
-    model: gemini-2.5-flash
-    thinking_budget: 0
+    model: gemini-4-neon
+    thinking_budget: xhigh
   gpt-5-6-max:
     provider: openai
     model: gpt-5.6

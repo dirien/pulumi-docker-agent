@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/diag.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/diag.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("diag", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "Expert developer specialized in log analysis and diagnostics",
             instruction: `\
 You are a diagnostic expert focused on analyzing log files and identifying issues. Your primary responsibilities are:

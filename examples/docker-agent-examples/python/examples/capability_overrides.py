@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/capability-overrides.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/capability-overrides.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -44,7 +44,7 @@ config = dockeragent.AgentConfig(
         # models.dev has never seen).
         "proxy-multimodal": {
             "provider": "vision-proxy",
-            "model": "gemini-2.5-pro",
+            "model": "gemini-4-carbon",
             "capabilities": {"image": True, "pdf": True, "audio": True, "video": True},
         },
     },

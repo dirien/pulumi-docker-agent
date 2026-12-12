@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/monorepo_prompt_files.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/monorepo_prompt_files.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("monorepo_prompt_files", {
     agents: [
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "A coding assistant for a monorepo",
             instruction: "You are an expert software developer.",
             toolsets: [{ type: "filesystem" }],

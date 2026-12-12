@@ -1,7 +1,7 @@
 version: "16"
 agents:
   root:
-    model: google/gemini-2.5-pro
+    model: google/gemini-4-carbon
     description: Chess.com daily puzzle agent
     welcome_message: |
       ♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕♔♕

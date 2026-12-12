@@ -11,6 +11,11 @@ agents:
     description: An assistant that never auto-compacts its sessions.
     instruction: You keep full conversation history and never lose context.
     session_compaction: false
+  bounded:
+    model: anthropic/claude-sonnet-5
+    description: An assistant that compacts after a fixed token budget.
+    instruction: You are a helpful assistant.
+    compaction_threshold_tokens: 100000
 models:
   fast:
     provider: anthropic
