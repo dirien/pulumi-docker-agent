@@ -1232,6 +1232,7 @@ const (
 	HarnessTypePi          = HarnessType("pi")
 	HarnessTypeOpenCode    = HarnessType("opencode")
 	HarnessTypeCommandCode = HarnessType("command-code")
+	HarnessTypeAntigravity = HarnessType("antigravity")
 )
 
 func (HarnessType) ElementType() reflect.Type {
@@ -1361,6 +1362,7 @@ func (o HarnessTypePtrOutput) ToStringPtrOutputWithContext(ctx context.Context) 
 //	HarnessTypePi
 //	HarnessTypeOpenCode
 //	HarnessTypeCommandCode
+//	HarnessTypeAntigravity
 type HarnessTypeInput interface {
 	pulumi.Input
 

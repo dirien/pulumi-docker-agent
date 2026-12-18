@@ -235,6 +235,7 @@ namespace ediri.DockerAgent
         public static HarnessType Pi { get; } = new HarnessType("pi");
         public static HarnessType OpenCode { get; } = new HarnessType("opencode");
         public static HarnessType CommandCode { get; } = new HarnessType("command-code");
+        public static HarnessType Antigravity { get; } = new HarnessType("antigravity");
 
         public static bool operator ==(HarnessType left, HarnessType right) => left.Equals(right);
         public static bool operator !=(HarnessType left, HarnessType right) => !left.Equals(right);

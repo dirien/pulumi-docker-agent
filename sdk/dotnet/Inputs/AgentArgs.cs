@@ -95,10 +95,16 @@ namespace ediri.DockerAgent.Inputs
         public Input<string>? CompactionModel { get; set; }
 
         /// <summary>
-        /// Fraction of the model's context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent's model takes precedence over this value.
+        /// Fraction of the model's context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent's model takes precedence over this value.
         /// </summary>
         [Input("compactionThreshold")]
         public Input<double>? CompactionThreshold { get; set; }
+
+        /// <summary>
+        /// Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model's context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent's model takes precedence over this value.
+        /// </summary>
+        [Input("compactionThresholdTokens")]
+        public Input<int>? CompactionThresholdTokens { get; set; }
 
         /// <summary>
         /// Description of the agent

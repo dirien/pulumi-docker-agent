@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/image_text_extractor.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/image_text_extractor.yaml by `make generate_config_types`. Do not edit.
 
 import ediri_docker_agent as dockeragent
 
@@ -17,7 +17,7 @@ config = dockeragent.AgentConfig(
         },
         "gemini": {
             "provider": "google",
-            "model": "gemini-2.5-flash",
+            "model": "gemini-4-hydrogen",
             "max_tokens": 8000,
         },
     },

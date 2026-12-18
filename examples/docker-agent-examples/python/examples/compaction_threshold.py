@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/compaction_threshold.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/compaction_threshold.yaml by `make generate_config_types`. Do not edit.
 #
 # Compaction Threshold Example
 #
@@ -53,6 +53,16 @@ config = dockeragent.AgentConfig(
             # this when full history matters more than the risk of hitting the
             # model's context limit.
             "session_compaction": False,
+        },
+        {
+            "name": "bounded",
+            "model": "anthropic/claude-sonnet-5",
+            "description": "An assistant that compacts after a fixed token budget.",
+            "instruction": "You are a helpful assistant.",
+            # Compact once estimated usage exceeds 100,000 tokens regardless of the
+            # model's context window size (cannot be combined with `compaction_threshold`
+            # on the same agent or model).
+            "compaction_threshold_tokens": 100000,
         },
     ],
 )

@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/bio.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/bio.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("bio", {
     agents: [
         {
             name: "root",
-            model: "google/gemini-2.5-flash",
+            model: "google/gemini-4-hydrogen",
             description: "Create a biography of the user based on internet searches.",
             instruction: `\
 Your goal is to present the user with a concise and informative biography based on their online presence.

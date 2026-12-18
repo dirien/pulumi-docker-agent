@@ -7,7 +7,7 @@ agents:
 models:
   gemini-flex:
     provider: google
-    model: gemini-2.5-flash
+    model: gemini-4-hydrogen
     provider_opts:
       service_tier: flex
     stream_idle_timeout: 20m

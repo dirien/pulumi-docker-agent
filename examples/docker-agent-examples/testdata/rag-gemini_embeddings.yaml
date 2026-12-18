@@ -1,7 +1,7 @@
 version: "16"
 agents:
   root:
-    model: google/gemini-2.5-flash
+    model: google/gemini-4-hydrogen
     description: assistant with RAG backed by Gemini embeddings
     instruction: |
       You are a helpful assistant with access to a knowledge base.

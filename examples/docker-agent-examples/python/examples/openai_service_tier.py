@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/openai-service-tier.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/openai-service-tier.yaml by `make generate_config_types`. Do not edit.
 #
 # Cost estimates use the actual response tier, not the requested tier or model name.
 # https://developers.openai.com/api/docs/guides/fast-mode

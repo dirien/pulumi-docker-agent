@@ -1,7 +1,7 @@
 version: "16"
 agents:
   root:
-    model: anthropic/claude-sonnet-4-5
+    model: anthropic/claude-sonnet-5-5
     description: Orchestrator
     instruction: Route coding tasks to the appropriate specialist.
     sub_agents:
@@ -12,7 +12,7 @@ agents:
     instruction: You are a senior software engineer.
     harness:
       type: claude-code
-      model: claude-sonnet-4-5
+      model: claude-sonnet-5-5
       effort: xhigh
   codex-coder:
     description: Codex for code generation

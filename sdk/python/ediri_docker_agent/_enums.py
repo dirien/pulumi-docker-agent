@@ -100,6 +100,7 @@ class HarnessType(_builtins.str, Enum):
     PI = "pi"
     OPEN_CODE = "opencode"
     COMMAND_CODE = "command-code"
+    ANTIGRAVITY = "antigravity"
 
 
 @pulumi.type_token("docker-agent:index:HookErrorPolicy")

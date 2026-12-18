@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/filesystem_allow_deny.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/filesystem_allow_deny.yaml by `make generate_config_types`. Do not edit.
 //
 // Demonstrates allow_list / deny_list for the filesystem tool.
 //
@@ -32,7 +32,7 @@ export const config = new dockeragent.AgentConfig("filesystem_allow_deny", {
         // even though they live under the home directory.
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "A filesystem agent restricted to its working directory and home folder.",
             instruction: `\
 You may read and write files under the current working directory and
@@ -52,7 +52,7 @@ and explain why.
         // Workspace-only variant: the agent can only see its own working tree.
         {
             name: "workspace_only",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "A filesystem agent that cannot leave its working directory.",
             instruction: `\
 You may only read and write files inside the current working directory.
@@ -66,7 +66,7 @@ filesystem.
         // forbids a few sensitive directories.
         {
             name: "guarded",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             description: "A filesystem agent with a small set of off-limits directories.",
             instruction: `\
 You have broad filesystem access, but a few directories are off-limits.

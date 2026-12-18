@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/model_context_window.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/model_context_window.yaml by `make generate_config_types`. Do not edit.
 //
 // Declare capacity for a custom endpoint and its named compaction model.
 // context_window is accounting metadata, not a request or DMR engine setting.

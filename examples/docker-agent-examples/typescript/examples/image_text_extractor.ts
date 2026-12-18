@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/image_text_extractor.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/image_text_extractor.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -6,7 +6,7 @@ export const config = new dockeragent.AgentConfig("image_text_extractor", {
     models: {
         gpt_vision: { provider: "openai", model: "gpt-5.6-sol", maxTokens: 4000 },
         claude: { provider: "anthropic", model: "claude-sonnet-4-6", maxTokens: 1000 },
-        gemini: { provider: "google", model: "gemini-2.5-flash", maxTokens: 8000 },
+        gemini: { provider: "google", model: "gemini-4-hydrogen", maxTokens: 8000 },
     },
     agents: [
         {

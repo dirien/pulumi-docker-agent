@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/rag/reranking.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/rag/reranking.yaml by `make generate_config_types`. Do not edit.
 //
 // This example demonstrates a chunked embeddings rag with final reranking of results
 //
@@ -93,8 +93,8 @@ When scoring relevance, prioritize:
             model: "hf.co/ggml-org/qwen3-reranker-0.6b-q8_0-gguf",
             maxTokens: 32000,
         },
-        "openai-rerank": { provider: "openai", model: "gpt-4.1-nano", maxTokens: 64000 },
-        "gemini-rerank": { provider: "google", model: "gemini-2.5-flash", maxTokens: 64000 },
+        "openai-rerank": { provider: "openai", model: "gpt-4.1-mini", maxTokens: 64000 },
+        "gemini-rerank": { provider: "google", model: "gemini-4-hydrogen", maxTokens: 64000 },
         "claude-rerank": { provider: "anthropic", model: "claude-sonnet-5", maxTokens: 64000 },
     },
 });

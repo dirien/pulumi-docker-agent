@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/capability-overrides.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/capability-overrides.yaml by `make generate_config_types`. Do not edit.
 
 import * as dockeragent from "@ediri/pulumi-docker-agent";
 
@@ -46,7 +46,7 @@ export const config = new dockeragent.AgentConfig("capability-overrides", {
         // models.dev has never seen).
         "proxy-multimodal": {
             provider: "vision-proxy",
-            model: "gemini-2.5-pro",
+            model: "gemini-4-carbon",
             capabilities: { image: true, pdf: true, audio: true, video: true },
         },
     },

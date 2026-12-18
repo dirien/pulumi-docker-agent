@@ -1,7 +1,7 @@
 version: "16"
 agents:
   root:
-    model: anthropic/claude-sonnet-4-5
+    model: anthropic/claude-sonnet-5-5
     description: A filesystem agent restricted to its working directory and home folder.
     instruction: |
       You may read and write files under the current working directory and
@@ -18,7 +18,7 @@ agents:
           - ~/.aws
           - ~/.docker
   workspace_only:
-    model: anthropic/claude-sonnet-4-5
+    model: anthropic/claude-sonnet-5-5
     description: A filesystem agent that cannot leave its working directory.
     instruction: |
       You may only read and write files inside the current working directory.
@@ -29,7 +29,7 @@ agents:
         allow_list:
           - .
   guarded:
-    model: anthropic/claude-sonnet-4-5
+    model: anthropic/claude-sonnet-5-5
     description: A filesystem agent with a small set of off-limits directories.
     instruction: |
       You have broad filesystem access, but a few directories are off-limits.

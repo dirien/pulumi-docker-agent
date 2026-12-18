@@ -1,4 +1,4 @@
-// Generated from docker-agent v1.166.0 examples/fallback_models.yaml by `make generate_config_types`. Do not edit.
+// Generated from docker-agent v1.171.0 examples/fallback_models.yaml by `make generate_config_types`. Do not edit.
 //
 // Example: Fallback Models for High Availability
 //
@@ -20,7 +20,7 @@ export const config = new dockeragent.AgentConfig("fallback_models", {
         // Minimal fallback configuration - just specify models, defaults handle the rest
         {
             name: "root",
-            model: "anthropic/claude-sonnet-4-5",
+            model: "anthropic/claude-sonnet-5-5",
             fallback: { models: ["openai/gpt-4o", "openai/gpt-5-mini"] },
             description: "A reliable assistant with automatic failover",
             instruction: `\
@@ -40,11 +40,11 @@ the system will automatically try alternative providers.
     // Example with explicit configuration (for power users):
     // agents:
     //   root:
-    //     model: anthropic/claude-sonnet-4-5
+    //     model: anthropic/claude-sonnet-5-5
     //     fallback:
     //       models:
     //         - fast_backup
-    //         - google/gemini-2.5-flash
+    //         - google/gemini-4-hydrogen
     //       retries: 3       # More retries for flaky networks
     //       cooldown: 5m     # Longer cooldown for persistent rate limits
     //       # Use retries: -1 to disable retries (try each model only once)

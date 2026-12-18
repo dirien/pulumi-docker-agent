@@ -74,6 +74,7 @@ export const HarnessType = {
     Pi: "pi",
     OpenCode: "opencode",
     CommandCode: "command-code",
+    Antigravity: "antigravity",
 } as const;
 
 export type HarnessType = (typeof HarnessType)[keyof typeof HarnessType];

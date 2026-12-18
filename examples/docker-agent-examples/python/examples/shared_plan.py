@@ -1,4 +1,4 @@
-# Generated from docker-agent v1.166.0 examples/shared_plan.yaml by `make generate_config_types`. Do not edit.
+# Generated from docker-agent v1.171.0 examples/shared_plan.yaml by `make generate_config_types`. Do not edit.
 #
 # Two agents collaborate on shared, named plans stored in a global folder
 # under the docker-agent data directory.
@@ -14,7 +14,7 @@ config = dockeragent.AgentConfig(
     agents=[
         {
             "name": "root",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Coordinator that routes work between the architect and the builder",
             "instruction": """\
 You coordinate a planning session between two specialists.
@@ -27,7 +27,7 @@ Keep iterating until the plan is complete, then summarize it for the user.
         },
         {
             "name": "architect",
-            "model": "anthropic/claude-sonnet-4-5",
+            "model": "anthropic/claude-sonnet-5-5",
             "description": "Drafts and revises high-level plans",
             "instruction": """\
 You are a software architect. Use list_plans to see existing plans and

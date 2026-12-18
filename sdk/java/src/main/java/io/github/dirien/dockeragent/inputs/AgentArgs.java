@@ -187,18 +187,33 @@ public final class AgentArgs extends com.pulumi.resources.ResourceArgs {
     }
 
     /**
-     * Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+     * Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
      * 
      */
     @Import(name="compactionThreshold")
     private @Nullable Output<Double> compactionThreshold;
 
     /**
-     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+     * @return Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
      * 
      */
     public Optional<Output<Double>> compactionThreshold() {
         return Optional.ofNullable(this.compactionThreshold);
+    }
+
+    /**
+     * Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+     * 
+     */
+    @Import(name="compactionThresholdTokens")
+    private @Nullable Output<Integer> compactionThresholdTokens;
+
+    /**
+     * @return Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+     * 
+     */
+    public Optional<Output<Integer>> compactionThresholdTokens() {
+        return Optional.ofNullable(this.compactionThresholdTokens);
     }
 
     /**
@@ -680,6 +695,7 @@ public final class AgentArgs extends com.pulumi.resources.ResourceArgs {
         this.commands = $.commands;
         this.compactionModel = $.compactionModel;
         this.compactionThreshold = $.compactionThreshold;
+        this.compactionThresholdTokens = $.compactionThresholdTokens;
         this.description = $.description;
         this.extra = $.extra;
         this.fallback = $.fallback;
@@ -962,7 +978,7 @@ public final class AgentArgs extends com.pulumi.resources.ResourceArgs {
         }
 
         /**
-         * @param compactionThreshold Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+         * @param compactionThreshold Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
          * 
          * @return builder
          * 
@@ -973,13 +989,34 @@ public final class AgentArgs extends com.pulumi.resources.ResourceArgs {
         }
 
         /**
-         * @param compactionThreshold Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). A compaction_threshold set on the agent&#39;s model takes precedence over this value.
+         * @param compactionThreshold Fraction of the model&#39;s context window at which proactive auto-compaction triggers for this agent. Must be greater than 0 and at most 1. Defaults to 0.9 (90% of the context window). Cannot be combined with compaction_threshold_tokens on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
          * 
          * @return builder
          * 
          */
         public Builder compactionThreshold(Double compactionThreshold) {
             return compactionThreshold(Output.of(compactionThreshold));
+        }
+
+        /**
+         * @param compactionThresholdTokens Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder compactionThresholdTokens(@Nullable Output<Integer> compactionThresholdTokens) {
+            $.compactionThresholdTokens = compactionThresholdTokens;
+            return this;
+        }
+
+        /**
+         * @param compactionThresholdTokens Absolute token count at which proactive auto-compaction triggers for this agent (capped at the model&#39;s context window). Must be greater than 0. Cannot be combined with compaction_threshold on the same agent. A threshold set on the agent&#39;s model takes precedence over this value.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder compactionThresholdTokens(Integer compactionThresholdTokens) {
+            return compactionThresholdTokens(Output.of(compactionThresholdTokens));
         }
 
         /**
