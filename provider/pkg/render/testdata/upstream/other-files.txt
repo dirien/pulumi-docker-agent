@@ -1,5 +1,15 @@
-# The example files of github.com/docker/docker-agent v1.166.0 that are not copied here.
+# The example files of github.com/docker/docker-agent v1.172.0 that are not copied here.
 README.md
+ag-ui/README.md
+ag-ui/index.html
+ag-ui/replay/.gitignore
+ag-ui/replay/attachments.mjs
+ag-ui/replay/conformance.mjs
+ag-ui/replay/package-lock.json
+ag-ui/replay/package.json
+ag-ui/replay/patch-cases.mjs
+ag-ui/replay/replay.mjs
+ag-ui/replay/state.mjs
 chat/main.go
 chatgpt-images.png
 dhi/.env
@@ -28,6 +38,8 @@ golibrary/stream/main.go
 golibrary/tool/eval.json
 golibrary/tool/main.go
 golibrary/yamlstrict/main.go
+markdown-transform/emphasis.py
+markdown-transform/settings.yaml.example
 mcp-events/README.md
 mcp-events/http.go
 mcp-events/main.go
