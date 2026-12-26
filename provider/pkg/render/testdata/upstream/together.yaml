@@ -3,7 +3,7 @@
 models:
   together_model:
     provider: togetherai
-    model: meta-llama/Llama-3.3-70B-Instruct-Turbo
+    model: deepseek-ai/DeepSeek-V4.1-Flash
 
 agents:
   root:
